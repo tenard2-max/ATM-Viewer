@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ app_title }}</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='viewer.css') }}">
+  <script>
+    window.ATM_APP_TITLE = {{ app_title | tojson }};
+    window.ATM_INITIAL_FILE = {{ initial_file | tojson }};
+    window.ATM_STATIC_MODE = false;
+    window.ATM_API_BASE = "";
+    window.ATM_DATA_BASE = "xml_cache/";
+    window.ATM_ASSET_BASE = "/atmf/";
+
+    // 원본 ATMFONT JS에서 오류가 나도 Viewer 자체는 중단하지 않습니다.
+    window.onerror = function(message, source, lineno, colno) {
+      console.warn("[ATMFONT JS ignored]", message, source, lineno, colno);
+      return true;
+    };
+    window.onunhandledrejection = function(event) {
+      console.warn("[ATMFONT Promise ignored]", event.reason);
+      event.preventDefault();
+    };
+  </script>
+</head>
+<body>
+  <header class="app-header">
+    <h1>{{ app_title }}</h1>
+    <div id="loadStatus">준비 중...</div>
+  </header>
+
+  <main class="layout">
+    <aside class="left-panel">
+      <div class="panel-title">XML Files</div>
+      <input id="screenSearch" type="search" placeholder="XML 검색">
+      <div id="screenList" class="screen-list"></div>
+    </aside>
+
+    <div class="splitter" id="leftSplitter" title="드래그: 크기 조절 / 더블클릭: 기본 비율"></div>
+
+    <section class="viewer-panel">
+      <div class="viewer-toolbar">
+        <strong id="currentTitle">No Screen</strong>
+        <div class="zoom-toolbar" aria-label="Zoom controls">
+          <button id="flowNextButton" class="zoom-button" type="button">다음</button>
+          <button id="flowAutoButton" class="zoom-button" type="button">자동진행</button>
+          <button class="zoom-button" data-zoom="fit">Fit</button>
+          <button class="zoom-button" data-zoom="0.5">50%</button>
+          <button class="zoom-button" data-zoom="0.75">75%</button>
+          <button class="zoom-button" data-zoom="1">100%</button>
+          <button class="zoom-button" data-zoom="1.25">125%</button>
+          <button class="zoom-button" data-zoom="1.5">150%</button>
+          <button class="zoom-button" data-zoom="2">200%</button>
+        </div>
+        <span id="screenSizeText">-</span>
+      </div>
+      <div class="atm-viewport">
+        <div id="atmStage" class="atm-stage">
+          <div id="atmScreen" class="atm-screen"></div>
+        </div>
+      </div>
+    </section>
+
+    <div class="splitter" id="rightSplitter" title="드래그: 크기 조절 / 더블클릭: 기본 비율"></div>
+
+    <aside class="right-panel">
+      <section class="info-card">
+        <h2>Screen Info</h2>
+        <dl>
+          <div><dt>Screen ID</dt><dd id="infoScreenId">-</dd></div>
+          <div><dt>XML</dt><dd id="infoFilename">-</dd></div>
+          <div><dt>Buttons</dt><dd id="infoButtonCount">0</dd></div>
+        </dl>
+      </section>
+
+      <section class="info-card">
+        <h2>Return Values</h2>
+        <ul id="returnList" class="compact-list"></ul>
+      </section>
+
+      <section class="info-card">
+        <h2>ActionFlags</h2>
+        <ul id="actionFlagList" class="compact-list"></ul>
+      </section>
+
+      <section class="info-card">
+        <h2>flow.json 후보</h2>
+        <ul id="flowList" class="compact-list"></ul>
+      </section>
+
+      <section class="info-card log-card">
+        <h2>Button Log</h2>
+        <pre id="buttonLog"></pre>
+      </section>
+
+      <section class="info-card log-card">
+        <h2>Flow Log</h2>
+        <pre id="flowLog"></pre>
+      </section>
+    </aside>
+  </main>
+
+  <script src="{{ url_for('static', filename='viewer.js') }}"></script>
+</body>
+</html>

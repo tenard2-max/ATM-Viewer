@@ -1,0 +1,538 @@
+{
+  "screen_id": "KR1002",
+  "filename": "KR1002.xml",
+  "screen_size": {
+    "width": 1024,
+    "height": 768
+  },
+  "buttons": [
+    {
+      "kind": "button",
+      "index": 0,
+      "class_name": "",
+      "text": "",
+      "raw_text": "",
+      "return_value": "J[J]",
+      "image_path": "cancel.png",
+      "x": 70.0,
+      "y": 678.0,
+      "width": 154.0,
+      "height": 72.0,
+      "visible": "show",
+      "layer": 2,
+      "iname": "12",
+      "text_style": {
+        "font_size": 38.0,
+        "color": "#ffffff",
+        "align": "left",
+        "top": 34.0,
+        "left": 75.0,
+        "center": "1",
+        "font": "kr"
+      },
+      "attributes": {
+        "className": "",
+        "urlpath": "cancel.png",
+        "breturn": "J[J]",
+        "bx": "70",
+        "by": "678",
+        "bw": "154",
+        "bh": "72",
+        "visibleis": "show",
+        "snd": "ding.mp3",
+        "dimd": "0",
+        "ignorePo": "0",
+        "po": "",
+        "iname": "12",
+        "rtnUIC": "0",
+        "ign": "false",
+        "levelIs": "0",
+        "indexG": "0",
+        "depthG": "2"
+      }
+    },
+    {
+      "kind": "button-meta",
+      "index": 1,
+      "class_name": "",
+      "text": "단기카드대출출금 (현금서비스출금)",
+      "raw_text": "단기카드대출출금 (현금서비스출금)",
+      "return_value": "G[102]",
+      "image_path": "",
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "visible": "meta",
+      "layer": 3,
+      "iname": "",
+      "text_style": {},
+      "attributes": {
+        "btext": "단기카드대출출금 (현금서비스출금)",
+        "breturn": "G[102]",
+        "depth": "3",
+        "type": "단기카드대출출금 (현금서비스출금)",
+        "shortType": "단기카드..."
+      }
+    },
+    {
+      "kind": "button-meta",
+      "index": 2,
+      "class_name": "",
+      "text": "단기카드대출조회 (현금서비스조회)",
+      "raw_text": "단기카드대출조회 (현금서비스조회)",
+      "return_value": "H[202]",
+      "image_path": "",
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "visible": "meta",
+      "layer": 3,
+      "iname": "",
+      "text_style": {},
+      "attributes": {
+        "btext": "단기카드대출조회 (현금서비스조회)",
+        "breturn": "H[202]",
+        "depth": "3",
+        "type": "단기카드대출조회 (현금서비스조회)",
+        "shortType": "단기카드..."
+      }
+    },
+    {
+      "kind": "button-meta",
+      "index": 3,
+      "class_name": "",
+      "text": "단기카드대출이체 (현금서비스이체)",
+      "raw_text": "단기카드대출이체 (현금서비스이체)",
+      "return_value": "I[303]",
+      "image_path": "",
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "visible": "meta",
+      "layer": 3,
+      "iname": "",
+      "text_style": {},
+      "attributes": {
+        "btext": "단기카드대출이체 (현금서비스이체)",
+        "breturn": "I[303]",
+        "depth": "3",
+        "type": "단기카드대출이체 (현금서비스이체)",
+        "shortType": "단기카드..."
+      }
+    },
+    {
+      "kind": "button-meta",
+      "index": 4,
+      "class_name": "",
+      "text": "장기카드대출 (카드론)",
+      "raw_text": "장기카드대출 (카드론)",
+      "return_value": "K[927]",
+      "image_path": "",
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "visible": "meta",
+      "layer": 3,
+      "iname": "",
+      "text_style": {},
+      "attributes": {
+        "btext": "장기카드대출 (카드론)",
+        "breturn": "K[927]",
+        "depth": "3",
+        "type": "장기카드대출 (카드론)",
+        "shortType": "장기카드..."
+      }
+    },
+    {
+      "kind": "button-meta",
+      "index": 5,
+      "class_name": "",
+      "text": "기프트카드 환불",
+      "raw_text": "기프트카드 환불",
+      "return_value": "A[337]",
+      "image_path": "",
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "visible": "meta",
+      "layer": 3,
+      "iname": "",
+      "text_style": {},
+      "attributes": {
+        "btext": "기프트카드 환불",
+        "breturn": "A[337]",
+        "depth": "3",
+        "type": "기프트카드 환불",
+        "shortType": "기프트카..."
+      }
+    },
+    {
+      "kind": "button-meta",
+      "index": 6,
+      "class_name": "",
+      "text": "포인트조회",
+      "raw_text": "포인트조회",
+      "return_value": "O[268]",
+      "image_path": "",
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "visible": "meta",
+      "layer": 3,
+      "iname": "",
+      "text_style": {},
+      "attributes": {
+        "btext": "포인트조회",
+        "breturn": "O[268]",
+        "depth": "3",
+        "type": "포인트조회",
+        "shortType": "포인트조..."
+      }
+    },
+    {
+      "kind": "button-meta",
+      "index": 7,
+      "class_name": "",
+      "text": "이용대금 조회/결제",
+      "raw_text": "이용대금 조회/결제",
+      "return_value": "L[334]",
+      "image_path": "",
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "visible": "meta",
+      "layer": 3,
+      "iname": "",
+      "text_style": {},
+      "attributes": {
+        "btext": "이용대금 조회/결제",
+        "breturn": "L[334]",
+        "depth": "3",
+        "type": "이용대금 조회/결제",
+        "shortType": "이용대금..."
+      }
+    }
+  ],
+  "labels": [
+    {
+      "kind": "label",
+      "class_name": "title_icon",
+      "text": "\"원하시는 거래를 선택해 주세요\"",
+      "raw_text": "\"원하시는 거래를 선택해 주세요\"",
+      "x": 0.0,
+      "y": 50.0,
+      "width": 0,
+      "height": 0,
+      "font_size": 32.0,
+      "color": "#008881",
+      "align": "center",
+      "layer": 0,
+      "iname": "0",
+      "attributes": {
+        "className": "title_icon",
+        "bText": "\"원하시는 거래를 선택해 주세요\"",
+        "bmx": "0",
+        "bmy": "50",
+        "tsize": "32",
+        "tcolor": "34945",
+        "lspacing": "-0.8",
+        "linesp": "10",
+        "talign": "CENTER",
+        "rotate": "0",
+        "xscale": "1",
+        "alp": "1",
+        "iname": "0",
+        "fontis": "kr",
+        "indexG": "0",
+        "depthG": "0",
+        "boldis": "0",
+        "uLineis": "0"
+      }
+    }
+  ],
+  "images": [
+    {
+      "kind": "image",
+      "tag": "msgXX",
+      "class_name": "",
+      "image_path": "ATEC_default.png",
+      "x": 0.0,
+      "y": -65.0,
+      "width": 1.0,
+      "height": 1.0,
+      "layer": 1,
+      "iname": "1",
+      "param": "",
+      "script": "",
+      "attributes": {
+        "className": "",
+        "urlpath": "ATEC_default.png",
+        "mbx": "0",
+        "mby": "-65",
+        "mbw": "1",
+        "mbh": "1",
+        "param": "",
+        "ign": "false",
+        "iname": "1",
+        "indexG": "0",
+        "rotate": "0",
+        "depthG": "1"
+      }
+    },
+    {
+      "kind": "image",
+      "tag": "cm",
+      "class_name": "makeBtns",
+      "image_path": "ATEC_makeBtns.png",
+      "x": 0.0,
+      "y": 0.0,
+      "width": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "iname": "makeBtn",
+      "param": "단기카드대출출금<br>(현금서비스출금)|G[102]|0|1|0;단기카드대출조회<br>(현금서비스조회)|H[202]|0|1|1;단기카드대출이체<br>(현금서비스이체)|I[303]|0|1|2;장기카드대출<br>(카드론)|K[927]|0|1|3;이용대금<br>조회/결제|L[334]|0|1|4;기프트카드<br>환불|A[337]|0|1|10;포인트조회|O[268]|0|1|11;",
+      "script": "ATEC_MakeBtns.js",
+      "attributes": {
+        "isBtn": "1",
+        "urlpath": "ATEC_makeBtns.png",
+        "mbx": "0",
+        "mby": "0",
+        "mbw": "0",
+        "mbh": "0",
+        "src": "ATEC_MakeBtns.js",
+        "class": "makeBtns",
+        "param": "단기카드대출출금<br>(현금서비스출금)|G[102]|0|1|0;단기카드대출조회<br>(현금서비스조회)|H[202]|0|1|1;단기카드대출이체<br>(현금서비스이체)|I[303]|0|1|2;장기카드대출<br>(카드론)|K[927]|0|1|3;이용대금<br>조회/결제|L[334]|0|1|4;기프트카드<br>환불|A[337]|0|1|10;포인트조회|O[268]|0|1|11;",
+        "iname": "makeBtn",
+        "param4": "단기카드대출출금<br>(현금서비스출금)|G[102]|0|1|0;단기카드대출조회<br>(현금서비스조회)|H[202]|0|1|1;단기카드대출이체<br>(현금서비스이체)|I[303]|0|1|2;장기카드대출<br>(카드론)|K[927]|0|1|3;이용대금<br>조회/결제|L[334]|0|1|4;기프트카드<br>환불|A[337]|0|1|10;포인트조회|O[268]|0|1|11;"
+      }
+    }
+  ],
+  "boxes": [
+    {
+      "kind": "box",
+      "class_name": "",
+      "x": 42.0,
+      "y": 148.0,
+      "width": 940.0,
+      "height": 1.0,
+      "background": "#666666",
+      "border": "#ffffff",
+      "alpha": 1.0,
+      "layer": 4,
+      "attributes": {
+        "className": "",
+        "xgab": "42",
+        "ygab": "148",
+        "wgab": "940",
+        "hgab": "1",
+        "lth": "0",
+        "lalpha": "0",
+        "xround": "0",
+        "lco": "16777215",
+        "bgco": "6710886",
+        "balpha": "1",
+        "shadowis": "0",
+        "iname": "0",
+        "rotate": "0",
+        "indexG": "0",
+        "globalIs": "0",
+        "shadowDi": "5",
+        "shadowAn": "45",
+        "shadowCo": "0",
+        "shadowAl": "1",
+        "shadowBl": "5",
+        "shadowSt": "1",
+        "shadowIn": "false",
+        "depthG": "4"
+      }
+    },
+    {
+      "kind": "box",
+      "class_name": "",
+      "x": 42.0,
+      "y": 659.0,
+      "width": 940.0,
+      "height": 1.0,
+      "background": "#666666",
+      "border": "#ffffff",
+      "alpha": 1.0,
+      "layer": 5,
+      "attributes": {
+        "className": "",
+        "xgab": "42",
+        "ygab": "659",
+        "wgab": "940",
+        "hgab": "1",
+        "lth": "0",
+        "lalpha": "0",
+        "xround": "0",
+        "lco": "16777215",
+        "bgco": "6710886",
+        "balpha": "1",
+        "shadowis": "0",
+        "iname": "1",
+        "rotate": "0",
+        "indexG": "1",
+        "globalIs": "1",
+        "shadowDi": "5",
+        "shadowAn": "45",
+        "shadowCo": "0",
+        "shadowAl": "1",
+        "shadowBl": "5",
+        "shadowSt": "1",
+        "shadowIn": "false",
+        "depthG": "5"
+      }
+    }
+  ],
+  "custom": [
+    {
+      "tag": "cm",
+      "script": "ATEC_MakeBtns.js",
+      "class_name": "makeBtns",
+      "param": "단기카드대출출금<br>(현금서비스출금)|G[102]|0|1|0;단기카드대출조회<br>(현금서비스조회)|H[202]|0|1|1;단기카드대출이체<br>(현금서비스이체)|I[303]|0|1|2;장기카드대출<br>(카드론)|K[927]|0|1|3;이용대금<br>조회/결제|L[334]|0|1|4;기프트카드<br>환불|A[337]|0|1|10;포인트조회|O[268]|0|1|11;",
+      "attributes": {
+        "isBtn": "1",
+        "urlpath": "ATEC_makeBtns.png",
+        "mbx": "0",
+        "mby": "0",
+        "mbw": "0",
+        "mbh": "0",
+        "src": "ATEC_MakeBtns.js",
+        "class": "makeBtns",
+        "param": "단기카드대출출금<br>(현금서비스출금)|G[102]|0|1|0;단기카드대출조회<br>(현금서비스조회)|H[202]|0|1|1;단기카드대출이체<br>(현금서비스이체)|I[303]|0|1|2;장기카드대출<br>(카드론)|K[927]|0|1|3;이용대금<br>조회/결제|L[334]|0|1|4;기프트카드<br>환불|A[337]|0|1|10;포인트조회|O[268]|0|1|11;",
+        "iname": "makeBtn",
+        "param4": "단기카드대출출금<br>(현금서비스출금)|G[102]|0|1|0;단기카드대출조회<br>(현금서비스조회)|H[202]|0|1|1;단기카드대출이체<br>(현금서비스이체)|I[303]|0|1|2;장기카드대출<br>(카드론)|K[927]|0|1|3;이용대금<br>조회/결제|L[334]|0|1|4;기프트카드<br>환불|A[337]|0|1|10;포인트조회|O[268]|0|1|11;"
+      }
+    }
+  ],
+  "layers": [
+    {
+      "tag": "bgx",
+      "layer": "4",
+      "iname": "0",
+      "class_name": ""
+    },
+    {
+      "tag": "bgx",
+      "layer": "5",
+      "iname": "1",
+      "class_name": ""
+    },
+    {
+      "tag": "btns",
+      "layer": "2",
+      "iname": "12",
+      "class_name": ""
+    },
+    {
+      "tag": "msgXX",
+      "layer": "1",
+      "iname": "1",
+      "class_name": ""
+    },
+    {
+      "tag": "bm",
+      "layer": "0",
+      "iname": "0",
+      "class_name": "title_icon"
+    },
+    {
+      "tag": "bmXX",
+      "layer": "3",
+      "iname": "1",
+      "class_name": ""
+    },
+    {
+      "tag": "ScreenName",
+      "layer": "0",
+      "iname": "",
+      "class_name": ""
+    },
+    {
+      "tag": "btn",
+      "layer": "3",
+      "iname": "",
+      "class_name": ""
+    },
+    {
+      "tag": "btn",
+      "layer": "3",
+      "iname": "",
+      "class_name": ""
+    },
+    {
+      "tag": "btn",
+      "layer": "3",
+      "iname": "",
+      "class_name": ""
+    },
+    {
+      "tag": "btn",
+      "layer": "3",
+      "iname": "",
+      "class_name": ""
+    },
+    {
+      "tag": "btn",
+      "layer": "3",
+      "iname": "",
+      "class_name": ""
+    },
+    {
+      "tag": "btn",
+      "layer": "3",
+      "iname": "",
+      "class_name": ""
+    },
+    {
+      "tag": "btn",
+      "layer": "3",
+      "iname": "",
+      "class_name": ""
+    }
+  ],
+  "action_flags": [],
+  "return_values": [
+    "J[J]",
+    "G[102]",
+    "H[202]",
+    "I[303]",
+    "K[927]",
+    "A[337]",
+    "O[268]",
+    "L[334]"
+  ],
+  "flow_candidates": [
+    {
+      "screen_id": "KR1002",
+      "layer": 4,
+      "type": "button",
+      "default_next_screen": "KR3001",
+      "next_screens": [
+        "KR3001",
+        "KR3002"
+      ],
+      "buttons": [
+        {
+          "set_action_flag": "A",
+          "next_screen": "KR3001"
+        },
+        {
+          "set_action_flag": "B",
+          "next_screen": "KR3002"
+        }
+      ],
+      "branches": [],
+      "parse_mode": "json"
+    }
+  ],
+  "_source_mtime": 1622074700.0
+}

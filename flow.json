@@ -1,0 +1,111 @@
+{
+  "transactionId": "ATM_SAMPLE_001",
+  "engine_rules": {
+    "return_value_rule": "FIRST_CHARACTER",
+    "max_path_depth": 100,
+    "max_screen_visit": 7
+  },
+  "screens": [
+    {
+      "screen_id": "KR0001",
+      "layer": 1,
+      "type": "button",
+      "buttons": [
+        {"set_action_flag": "A", "next_screen": "KR9010", "caption": "예금출금"},
+        {"set_action_flag": "B", "next_screen": "KR9010", "caption": "조회거래"},
+        {"set_action_flag": "C", "next_screen": "KR9010", "caption": "계좌이체"},
+        {"set_action_flag": "D", "next_screen": "KR9010", "caption": "공과금"},
+        {"set_action_flag": "E", "next_screen": "KR9010", "caption": "전자통장"},
+        {"set_action_flag": "F", "next_screen": "KR9010", "caption": "기타"},
+        {"set_action_flag": "G", "next_screen": "KR9010", "caption": "신용카드"},
+        {"set_action_flag": "H", "next_screen": "KR9010", "caption": "무매체"},
+        {"set_action_flag": "L", "next_screen": "KR9010", "caption": "저시력"},
+        {"set_action_flag": "M", "next_screen": "KR9010", "caption": "상품권"},
+        {"set_action_flag": "N", "next_screen": "KR9010", "caption": "외국어"},
+        {"set_action_flag": "O", "next_screen": "KR9010", "caption": "글로벌"},
+        {"set_action_flag": "P", "next_screen": "KR9010", "caption": "이벤트"}
+      ]
+    },
+    {
+      "screen_id": "KR9010",
+      "layer": 2,
+      "type": "auto",
+      "next_screen": "KR0056"
+    },
+    {
+      "screen_id": "KR0056",
+      "layer": 3,
+      "type": "branch",
+      "branch_by": "action_flag",
+      "default_next_screen": "KR1001",
+      "branches": [
+        {"value": "A", "next_screen": "KR1001"},
+        {"value": "C", "next_screen": "KR1006"},
+        {"value": "D", "next_screen": "KR1004"},
+        {"value": "B", "next_screen": "KR1002"}
+      ]
+    },
+    {
+      "screen_id": "KR1001",
+      "layer": 4,
+      "type": "button",
+      "buttons": [
+        {"set_action_flag": "A", "next_screen": "KR3001"},
+        {"set_action_flag": "B", "next_screen": "KR3002"}
+      ]
+    },
+     {
+      "screen_id": "KR1004",
+      "layer": 4,
+      "type": "button",
+      "buttons": [
+        {"set_action_flag": "A", "next_screen": "KR3001"},
+        {"set_action_flag": "B", "next_screen": "KR3002"}
+      ]
+    },
+    {
+      "screen_id": "KR1006",
+      "layer": 4,
+      "type": "button",
+      "buttons": [
+        {"set_action_flag": "A", "next_screen": "KR3001"},
+        {"set_action_flag": "B", "next_screen": "KR3002"}
+      ]
+    },	
+    {
+      "screen_id": "KR1002",
+      "layer": 4,
+      "type": "button",
+      "buttons": [
+        {"set_action_flag": "A", "next_screen": "KR3001"},
+        {"set_action_flag": "B", "next_screen": "KR3002"}
+      ]
+    },
+    {
+      "screen_id": "KR3001",
+      "layer": 5,
+      "type": "button",
+      "default_next_screen": "KR5015",
+      "buttons": []
+    },
+    {
+      "screen_id": "KR3002",
+      "layer": 5,
+      "type": "button",
+      "default_next_screen": "KR5015",
+      "buttons": []
+    },
+    {
+      "screen_id": "KR5015",
+      "layer": 6,
+      "type": "auto",
+      "next_screen": "KR9001"
+    },
+    {
+      "screen_id": "KR9001",
+      "layer": 7,
+      "type": "button",
+      "buttons": []
+    }
+  ]
+}
